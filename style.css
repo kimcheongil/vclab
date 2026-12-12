@@ -9,7 +9,7 @@ main > h2:first-child, main > section:first-child > h2:first-child { margin-top:
 main > p:first-child { margin-top: 0; }
 
 header .brand {
-    font-size: 36px;
+    font-size: 44px;
     font-weight: 600;
     text-align: center;
     display: block;
@@ -17,7 +17,7 @@ header .brand {
 }
 
 .lab-logo {
-    width: 560px;
+    width: 480px;
     max-width: 100%;
     height: auto;
     display: block;
