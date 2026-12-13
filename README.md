@@ -10,3 +10,5 @@ Logo: Upload your own logo.svg beside index.html. Only the Home page uses this f
 Upload both logo.svg (Home content) and vclogo.svg (shared header) alongside index.html.
 
 Keep logo.svg and vclogo.svg in the repository root. Publications are based on the CV dated June 19, 2026. Contact office source: https://psy.jbnu.ac.kr/psy/2644/subview.do
+
+Header: adjust `.header-logo` for the symbol size and `header .brand` for the title size and spacing.
