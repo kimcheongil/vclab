@@ -48,8 +48,10 @@ header .brand {
     display: block;
     width: 100%;
     text-align: center;
-    font-size: 40px;
+    font-size: clamp(32px, 5vw, 48px);
     font-weight: 600;
+    line-height: 1.4;
+    padding-inline: 90px;
 }
 
 .header-logo {
@@ -59,7 +61,7 @@ header .brand {
     left: 0;
     height: calc(100% - 30px);
     width: auto;
-    max-width: none;
+    max-width: 80px;
     margin: 0;
     object-fit: contain;
 }
@@ -146,6 +148,14 @@ main > p:first-child {
 .home-intro {
     margin: 0 0 40px;
     text-align: left;
+}
+
+.home-question {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin: 0 0 28px;
 }
 
 .home-intro p {
@@ -258,18 +268,25 @@ footer {
     }
 
     header .brand {
-        font-size: clamp(24px, 6vw, 40px);
+        font-size: clamp(24px, 5vw, 36px);
+        padding-inline: 48px;
         gap: 10px;
         line-height: 1.2;
     }
 
     .header-logo {
+        height: auto;
+        bottom: auto;
         width: 40px;
     }
 }
 
 /* Home introduction on mobile */
 @media (max-width: 600px) {
+    .home-question {
+        font-size: 26px;
+    }
+
     .home-intro p {
         font-size: 16px;
     }
