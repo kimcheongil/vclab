@@ -202,17 +202,17 @@ main > p:first-child {
 
 .person {
     display: grid;
-    grid-template-columns: 180px 1fr;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: start;
     gap: 30px;
 }
 
 .portrait {
     background: #eef2f1;
-    aspect-ratio: 4/5;
-    display: grid;
-    place-items: center;
-    color: #697575;
-    font-size: 13px;
+    aspect-ratio: 4 / 5;
+    display: block;
+    object-fit: cover;
+    object-position: center;
 }
 
 .person img {
@@ -260,7 +260,7 @@ footer {
     }
 
     .portrait {
-        max-width: 160px;
+        max-width: 200px;
     }
 
     nav {
