@@ -245,3 +245,7 @@ footer {
         width: 40px;
     }
 }
+
+body {
+    cursor: url("vclogo.svg") 16 16, auto;
+}
