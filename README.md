@@ -1,4 +1,4 @@
-# Vision & Consciousness Lab
+# Vision, Consciousness and Metacognition Lab
 
 Upload all files in this folder to the root of a public GitHub repository. In Settings > Pages, select Deploy from a branch, main, / (root), then Save.
 
