@@ -315,6 +315,7 @@ footer {
     gap: 30px;
 }
 
+.home .home-text h1,
 .home .home-text p {
     text-align: left;
     margin-left: 0;
